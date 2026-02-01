@@ -8,6 +8,7 @@ export interface Asset {
   change30d: number;
   isHigh: boolean; // Trading near 24h high
   isLow: boolean;  // Trading near 24h low
+  currency?: string;
   history: { time: string; price: number }[];
 }
 
